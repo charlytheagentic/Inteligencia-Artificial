@@ -7,6 +7,7 @@ Biblioteca profesional de conocimiento y aplicaciones.
 
 - [Fundamentos](01-Fundamentos/README.md)
 - [Proyectos Aplicados](04-Proyectos-Aplicados/README.md)
+- [Casos de Uso](05-Casos-de-Uso/README.md)
 
 ## Catálogo de materiales
 
@@ -23,4 +24,14 @@ Biblioteca profesional de conocimiento y aplicaciones.
 | [Proyectos En Fintech](04-Proyectos-Aplicados/IA-P04-Proyectos-En-Fintech/README.md) |  |  |
 | [Proyectos GenAI para Producción](04-Proyectos-Aplicados/IA-P04-Proyectos-GenAI-para-Producci%C3%B3n/README.md) |  |  |
 | [Proyectos RAG EndToEnd](04-Proyectos-Aplicados/IA-P04-Proyectos-RAG-EndToEnd/README.md) |  |  |
+| [AI Projects Para Problemas Reales de Negocios](05-Casos-de-Uso/IA-C05-AI-Projects-Para-Problemas-Reales-de-Negocios/README.md) |  |  |
+| [Aplicaciones GenAI en AWS](05-Casos-de-Uso/IA-C05-Aplicaciones-GenAI-en-AWS/README.md) |  |  |
+| [Casos de uso valiosos de GenAI](05-Casos-de-Uso/IA-C05-Casos-de-uso-valiosos-de-GenAI/README.md) |  |  |
+| [Contratacion Activa Ingenieros de GenAI y LLMs](05-Casos-de-Uso/IA-C05-Contratacion-Activa-Ingenieros-de-GenAI-y-LLMs/README.md) |  |  |
+| [Cómo GenAI Puede Apoyar a Empresas Industria Alimentaria](05-Casos-de-Uso/IA-C05-C%C3%B3mo-GenAI-Puede-Apoyar-a-Empresas-Industria-Alimentaria/README.md) |  |  |
+| [Formas en que GenAI cambia enfoque empresas hacia datos](05-Casos-de-Uso/IA-C05-Formas-en-que-GenAI-cambia-enfoque-empresas-hacia-datos/README.md) |  |  |
+| [GenAI Apuesta que Empresas Deben Tomar](05-Casos-de-Uso/IA-C05-GenAI-Apuesta-que-Empresas-Deben-Tomar/README.md) |  |  |
+| [Impacto Ambiental GenAI](05-Casos-de-Uso/IA-C05-Impacto-Ambiental-GenAI/README.md) |  |  |
+| [Mejorando Comercio Electrónico con GenAI Parte 1](05-Casos-de-Uso/IA-C05-Mejorando-Comercio-Electr%C3%B3nico-con-GenAI-Parte-1/README.md) |  |  |
+| [Por qué fracasan chatbots internos y cómo usar GenAI](05-Casos-de-Uso/IA-C05-Por-qu%C3%A9-fracasan-chatbots-internos-y-c%C3%B3mo-usar-GenAI/README.md) |  |  |
 <!-- PORTAFOLIO:FIN -->
