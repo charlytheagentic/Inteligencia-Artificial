@@ -8,6 +8,7 @@ Biblioteca profesional de conocimiento y aplicaciones.
 - [Fundamentos](01-Fundamentos/README.md)
 - [Proyectos Aplicados](04-Proyectos-Aplicados/README.md)
 - [Casos de Uso](05-Casos-de-Uso/README.md)
+- [Investigacion](06-Investigacion/README.md)
 
 ## Catálogo de materiales
 
@@ -34,4 +35,9 @@ Biblioteca profesional de conocimiento y aplicaciones.
 | [Impacto Ambiental GenAI](05-Casos-de-Uso/IA-C05-Impacto-Ambiental-GenAI/README.md) |  |  |
 | [Mejorando Comercio Electrónico con GenAI Parte 1](05-Casos-de-Uso/IA-C05-Mejorando-Comercio-Electr%C3%B3nico-con-GenAI-Parte-1/README.md) |  |  |
 | [Por qué fracasan chatbots internos y cómo usar GenAI](05-Casos-de-Uso/IA-C05-Por-qu%C3%A9-fracasan-chatbots-internos-y-c%C3%B3mo-usar-GenAI/README.md) |  |  |
+| [Brief Ejecutivo Fotonica Integrada](06-Investigacion/IA-I06-Brief_Ejecutivo-Fotonica_Integrada/README.md) |  |  |
+| [Brief Ejecutivo IA Fisica](06-Investigacion/IA-I06-Brief_Ejecutivo-IA_Fisica/README.md) |  |  |
+| [Brief Ejecutivo IA Transformacion Trabajo Empresarial](06-Investigacion/IA-I06-Brief_Ejecutivo-IA_Transformacion_Trabajo_Empresarial/README.md) |  |  |
+| [Brief Ejecutivo IA y Futuro del Trabajo](06-Investigacion/IA-I06-Brief_Ejecutivo-IA_y_Futuro_del_Trabajo/README.md) |  |  |
+| [Brief Ejecutivo Transformacion Digital IA](06-Investigacion/IA-I06-Brief_Ejecutivo-Transformacion_Digital_IA/README.md) |  |  |
 <!-- PORTAFOLIO:FIN -->
