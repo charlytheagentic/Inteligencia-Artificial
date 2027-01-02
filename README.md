@@ -9,6 +9,7 @@ Biblioteca profesional de conocimiento y aplicaciones.
 - [Proyectos Aplicados](04-Proyectos-Aplicados/README.md)
 - [Casos de Uso](05-Casos-de-Uso/README.md)
 - [Investigacion](06-Investigacion/README.md)
+- [Recursos Educativos](08-Recursos-Educativos/README.md)
 
 ## Catálogo de materiales
 
@@ -40,4 +41,14 @@ Biblioteca profesional de conocimiento y aplicaciones.
 | [Brief Ejecutivo IA Transformacion Trabajo Empresarial](06-Investigacion/IA-I06-Brief_Ejecutivo-IA_Transformacion_Trabajo_Empresarial/README.md) |  |  |
 | [Brief Ejecutivo IA y Futuro del Trabajo](06-Investigacion/IA-I06-Brief_Ejecutivo-IA_y_Futuro_del_Trabajo/README.md) |  |  |
 | [Brief Ejecutivo Transformacion Digital IA](06-Investigacion/IA-I06-Brief_Ejecutivo-Transformacion_Digital_IA/README.md) |  |  |
+| [AI Projects](08-Recursos-Educativos/IA-E08-AI-Projects/README.md) |  |  |
+| [AI Projects Habilidades AI Engineer](08-Recursos-Educativos/IA-E08-AI-Projects-Habilidades-AI-Engineer/README.md) |  |  |
+| [AI Projects Principiantes](08-Recursos-Educativos/IA-E08-AI-Projects-Principiantes/README.md) |  |  |
+| [Carreras IA](08-Recursos-Educativos/IA-E08-Carreras-IA/README.md) |  |  |
+| [Habilidades Razonamiento Aplicaciones LLM](08-Recursos-Educativos/IA-E08-Habilidades-Razonamiento-Aplicaciones-LLM/README.md) |  |  |
+| [Herramientas IA Roles AI Engineer](08-Recursos-Educativos/IA-E08-Herramientas-IA-Roles-AI-Engineer/README.md) |  |  |
+| [Proyectos Integrales Portafolio GenAI](08-Recursos-Educativos/IA-E08-Proyectos-Integrales-Portafolio-GenAI/README.md) |  |  |
+| [Proyectos Portafolio Usando LLMs](08-Recursos-Educativos/IA-E08-Proyectos-Portafolio-Usando-LLMs/README.md) |  |  |
+| [Recursos IA Engineer](08-Recursos-Educativos/IA-E08-Recursos-IA-Engineer/README.md) |  |  |
+| [Startups IA](08-Recursos-Educativos/IA-E08-Startups-IA/README.md) |  |  |
 <!-- PORTAFOLIO:FIN -->
